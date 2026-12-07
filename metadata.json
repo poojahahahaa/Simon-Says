@@ -1,0 +1,6 @@
+{
+  "name": "Simon Says — The Magical Garden",
+  "description": "An immersive 3D cognitive-play experience for children set in a gentle magical garden of listening, remembering, and exploring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

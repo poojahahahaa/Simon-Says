@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --forest-midnight: #09131c;
+  --forest-deep: #0f1d28;
+  --forest-teal: #152b34;
+  --forest-panel: rgba(11, 22, 32, 0.88);
+  --forest-panel-soft: rgba(16, 32, 44, 0.84);
+  --cyan-glow: #6ee7f2;
+  --ice-blue: #a8ebff;
+  --amber-gold: #f1c264;
+  --violet-accent: #9b84e8;
+  --cream-text: #f2f4ef;
+  --cream-muted: #b6c5ce;
+  --gold-border: rgba(130, 214, 232, 0.34);
+  --teal-accent: #2d7a82;
+  --teal-accent-hover: #24656c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  color: var(--cream-text);
+  background-color: #081119;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Luminous teal & amber range slider */
+input[type='range'].garden-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(110, 231, 242, 0.22);
+  outline: none;
+}
+
+input[type='range'].garden-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #48a9b8;
+  border: 2px solid #eaf6f8;
+  box-shadow: 0 1px 6px rgba(6, 15, 22, 0.55);
+  cursor: pointer;
+}
+
+input[type='range'].garden-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #48a9b8;
+  border: 2px solid #eaf6f8;
+  box-shadow: 0 1px 6px rgba(6, 15, 22, 0.55);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
